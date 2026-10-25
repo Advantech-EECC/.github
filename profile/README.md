@@ -18,6 +18,10 @@ A Modular BSP is a lightweight board support package tailored for Yocto-based Io
 * [ROM-5722](https://www.advantech.com/en-eu/products/77b59009-31a9-4751-bee1-45827a844421/rom-5722/mod_11aa0c77-868e-4014-8151-ac7a7a1c5c1b) (`rom5722-db2510` NXP i.MX 8M Plus)
 * [RSB-3720](https://www.advantech.com/en-eu/products/5912096e-f242-4b17-993a-1acdcaada6f6/rsb-3720/mod_d2f1b0bc-650b-449a-8ef7-b65ce4f69949) (`rsb3720` NXP i.MX 8M Plus)
 
+#### Rockchip
+
+* [RSB-4810](https://www.advantech.com/en-eu/products/b6edc1fb-ade2-4760-986c-451b7b3d6dd5/rsb-4810/mod_244fc43f-9c10-43c8-bf08-79cda2e5a8bd) (`rsb4810` Rockchip RK3568)
+
 ### Repositories
 
 * [bsp-registry](https://github.com/Advantech-EECC/bsp-registry): Advantech BSP configurations registry.
