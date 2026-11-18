@@ -16,6 +16,8 @@ A Modular BSP is a lightweight board support package tailored for Yocto-based Io
 * [ROM-5721](https://www.advantech.com/en-eu/products/77b59009-31a9-4751-bee1-45827a844421/rom-5721/mod_271dbc68-878b-486d-85cf-30cc9f1f8f16) (`rom5721-db5901` NXP i.MX 8M Mini)
 * [ECU-150 A1](https://www.advantech.com/en-us/products/7332cf9e-bf70-4a79-b0b6-fd8a2182cd72/ecu-150/mod_7af3b0b8-4e52-4ed2-bbdc-22ad3222def0) (`ecu150a1` NXP i.MX 8M )
 * [ROM-5722](https://www.advantech.com/en-eu/products/77b59009-31a9-4751-bee1-45827a844421/rom-5722/mod_11aa0c77-868e-4014-8151-ac7a7a1c5c1b) (`rom5722-db2510` NXP i.MX 8M Plus)
+* [ROM-5720](https://www.advantech.com/en-eu/products/77b59009-31a9-4751-bee1-45827a844421/rom-5720/mod_4fbfe9fa-f5b2-4ba8-940e-e47585ad0fef) (`rom5720-db5901` NXP i.MX 8M)
+* [ROM-5620](https://www.advantech.com/en-eu/products/77b59009-31a9-4751-bee1-45827a844421/rom-5620/mod_af8aa75b-54fb-4890-8ea6-a927fe0ea2e1) (`rom5620-db5901` NXP i.MX 8X)
 * [RSB-3720](https://www.advantech.com/en-eu/products/5912096e-f242-4b17-993a-1acdcaada6f6/rsb-3720/mod_d2f1b0bc-650b-449a-8ef7-b65ce4f69949) (`rsb3720` NXP i.MX 8M Plus)
 
 #### Rockchip
